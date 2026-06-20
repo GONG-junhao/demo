@@ -1,0 +1,39 @@
+# Python 虚拟环境
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 大文件 (>100MB) - 不上传 GitHub
+*.parquet
+*.pkl
+*.joblib
+6/UserBehavior.csv
+m1_final_clean.parquet
+
+# Jupyter
+.ipynb_checkpoints/
+
+# 运行时输出
+experiment_metrics.csv
+backpressure_metrics.csv
+scored_events.csv
+streaming_logs.jsonl
+
+# 环境变量 (含 API Key)
+.env
+
+# OS
+.DS_Store
+Thumbs.db

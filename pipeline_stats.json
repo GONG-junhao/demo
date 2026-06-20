@@ -1,0 +1,68 @@
+{
+  "numerical": {
+    "imputer_strategy": "median",
+    "features": [
+      "category_id",
+      "timestamp",
+      "session_id_num"
+    ],
+    "medians": [
+      2827444.0,
+      1511965060.5,
+      205.0
+    ],
+    "scaler": {
+      "mean": [
+        2747454.4367,
+        1511961769.8673,
+        218.3604
+      ],
+      "scale": [
+        1441749.6131470855,
+        234928.7079947704,
+        156.9620110467498
+      ],
+      "var": [
+        2078641947009.7705,
+        55191497840.092094,
+        24637.072911840005
+      ],
+      "n_samples": 10000
+    }
+  },
+  "time": {
+    "hour": {
+      "mean": [
+        14.9437
+      ],
+      "scale": [
+        6.294150483583945
+      ]
+    },
+    "day": {
+      "mean": [
+        3.611
+      ],
+      "scale": [
+        2.046088707754383
+      ]
+    }
+  },
+  "categorical": {
+    "imputer_strategy": "most_frequent",
+    "categories": [
+      [
+        "buy",
+        "cart",
+        "fav",
+        "pv"
+      ]
+    ],
+    "feature_names": [
+      "behavior_type"
+    ]
+  },
+  "n_samples": 10000,
+  "csv_path": "d:/vscode-demo/6/UserBehavior.csv",
+  "fitted_at": "2026-04-28T10:51:20.176789+08:00"
+}
